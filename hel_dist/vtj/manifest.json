@@ -1,0 +1,18 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-echarts6",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Echarts6",
+  "assetsLibrary": "MeltCompsVue3Echarts6Material",
+  "components": [
+    "E6App",
+    "EchartsChart",
+    "E6LineChart",
+    "E6BarChart",
+    "E6PieChart",
+    "E6GaugeChart"
+  ],
+  "material": "e4379eae995ec5e6/material.js",
+  "hel": "e4379eae995ec5e6/hel.js",
+  "umd": "e4379eae995ec5e6/umd.js"
+}
